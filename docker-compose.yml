@@ -1,0 +1,7 @@
+services:
+  vite-app:
+    build: .
+    ports:
+      - "4001:4001"
+    restart: always
+    container_name: prod-agent-acmevoice-fe
